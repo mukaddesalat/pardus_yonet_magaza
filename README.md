@@ -6,16 +6,20 @@ Bu depo, **Lab Kaptanı (Pardus Sınıf Yönetimi)** uygulaması için öğretme
 Okullardaki Lab Kaptanı uygulaması, tüm depoyu klonlamadan doğrudan bu depodaki `katalog.json` dosyasını HTTP GET ile çeker.
 URL: `https://raw.githubusercontent.com/mukaddesalat/pardus_yonet_magaza/main/katalog.json`
 
-## 🧰 Hazır Araçlar Listesi (Katalog)
-1. **Veyon Servisini Kontrol Et ve Başlat** (`veyon-servis-ac`)
-2. **Yerel Alan Adı (Hosts) Dağıt** (`hosts-kayit-ekle`)
-3. **Kullanıcı ve Ev Dizinini Sil** (`kullanici-ev-dizini-sil`)
-4. **Disk ve RAM Sağlık Özeti** (`disk-bellek-raporu`)
-5. **Kilitli ve Bozuk Paketleri Onar** (`bozuk-paket-onar`)
-6. **Öğrenci Masaüstü ve İndirilenleri Temizle** (`ogrenci-masaustu-temizle`)
-7. **Tarayıcı Önbellek ve Açık Oturumları Temizle** (`tarayici-sifirla`)
-8. **Ağ ve Ağ Geçidi Bağlantı Testi** (`ag-baglanti-testi`)
-9. **Güncellenebilir Paket Sayacı ve Raporu** (`paket-guncelleme-sayaci`)
+## 🧰 Hazır Araçlar Listesi (Katalog - 13 Araç)
+1. **Tekil Tarayıcı: Sadece Firefox Bırak ve Varsayılan Yap** (`sadece-firefox-yap`)
+2. **Çift Tarayıcı: Firefox ve Chromium Bırak, Diğerlerini Temizle** (`firefox-ve-chromium-yap`)
+3. **Tekil Tarayıcı: Sadece Chromium Bırak ve Varsayılan Yap** (`sadece-chromium-yap`)
+4. **Sistemi ve Tüm Paketleri Güncelle (APT Full Upgrade)** (`tum-paketleri-guncelle`)
+5. **Veyon Servisini Kontrol Et ve Başlat** (`veyon-servis-ac`)
+6. **Yerel Alan Adı (Hosts) Dağıt** (`hosts-kayit-ekle`)
+7. **Kullanıcı ve Ev Dizinini Sil** (`kullanici-ev-dizini-sil`)
+8. **Disk ve RAM Sağlık Özeti** (`disk-bellek-raporu`)
+9. **Kilitli ve Bozuk Paketleri Onar** (`bozuk-paket-onar`)
+10. **Öğrenci Masaüstü ve İndirilenleri Temizle** (`ogrenci-masaustu-temizle`)
+11. **Tarayıcı Önbellek ve Açık Oturumları Temizle** (`tarayici-sifirla`)
+12. **Ağ ve Ağ Geçidi Bağlantı Testi** (`ag-baglanti-testi`)
+13. **Güncellenebilir Paket Sayacı ve Raporu** (`paket-guncelleme-sayaci`)
 
 ## 🤝 Katkıda Bulunma ve Araç Geliştirme Rehberi
 Öğretmenlerin katkı sağlaması için karmaşık dijital imza süreçlerine gerek yoktur:
