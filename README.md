@@ -6,7 +6,7 @@ Bu depo, **Lab Kaptanı (Pardus Sınıf Yönetimi)** uygulaması için öğretme
 Okullardaki Lab Kaptanı uygulaması, tüm depoyu klonlamadan doğrudan bu depodaki `katalog.json` dosyasını HTTP GET ile çeker.
 URL: `https://raw.githubusercontent.com/mukaddesalat/pardus_yonet_magaza/main/katalog.json`
 
-## 🧰 Hazır Araçlar Listesi (Katalog - 13 Araç)
+## 🧰 Hazır Araçlar Listesi (Katalog - 14 Araç)
 1. **Tekil Tarayıcı: Sadece Firefox Bırak ve Varsayılan Yap** (`sadece-firefox-yap`)
 2. **Çift Tarayıcı: Firefox ve Chromium Bırak, Diğerlerini Temizle** (`firefox-ve-chromium-yap`)
 3. **Tekil Tarayıcı: Sadece Chromium Bırak ve Varsayılan Yap** (`sadece-chromium-yap`)
@@ -20,6 +20,7 @@ URL: `https://raw.githubusercontent.com/mukaddesalat/pardus_yonet_magaza/main/ka
 11. **Tarayıcı Önbellek ve Açık Oturumları Temizle** (`tarayici-sifirla`)
 12. **Ağ ve Ağ Geçidi Bağlantı Testi** (`ag-baglanti-testi`)
 13. **Güncellenebilir Paket Sayacı ve Raporu** (`paket-guncelleme-sayaci`)
+14. **Pardus 23 Edu Oyunlarını Listele ve Kaldır** (`pardus-oyunlari-kaldir`)
 
 ## 🤝 Katkıda Bulunma ve Araç Geliştirme Rehberi
 Öğretmenlerin katkı sağlaması için karmaşık dijital imza süreçlerine gerek yoktur:

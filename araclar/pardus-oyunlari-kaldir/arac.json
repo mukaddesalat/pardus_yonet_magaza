@@ -1,0 +1,42 @@
+{
+  "id": "pardus-oyunlari-kaldir",
+  "ad": "Pardus 23 Edu Oyunlarını Listele ve Kaldır",
+  "kategori": "bakim",
+  "risk": "yikici",
+  "ozet": "Pardus 23 Edu ile gelen veya sonradan kurulan bilgisayar oyunlarını APT, .desktop, Flatpak ve Snap üzerinden tespit edip listeler; isteğe bağlı olarak eğitsel oyunları koruyarak kaldırır.",
+  "yazar": "Pardus Lab Topluluğu",
+  "surum": "1.0.0",
+  "sudo": true,
+  "zaman_asimi": 180,
+  "parametreler": [
+    {
+      "ad": "sadece_listele",
+      "etiket": "Sadece kurulu oyunları listele (kaldırma yapma / önizleme)",
+      "tip": "onay",
+      "varsayilan": true,
+      "aciklama": "İşaretliyken yalnızca bilgisayarda tespit edilen oyun paketlerini ve kısayollarını raporlar; sistemden hiçbir paket silinmez. Kaldırmak için işareti kaldırın."
+    },
+    {
+      "ad": "egitsel_oyunlari_koru",
+      "etiket": "Eğitsel ve zeka oyunlarını koru (GCompris, Gbrainy, TuxMath vb.)",
+      "tip": "onay",
+      "varsayilan": true,
+      "aciklama": "İşaretliyken gcompris-qt, gbrainy, tuxmath, tuxtype, ktuberling, blinken, kanagram, khangman, childsplay gibi eğitsel/zeka oyunları korunur."
+    },
+    {
+      "ad": "haric_tut",
+      "etiket": "Hariç tutulacak paket adları (isteğe bağlı)",
+      "tip": "metin",
+      "varsayilan": "",
+      "zorunlu": false,
+      "aciklama": "Kaldırılmasını istemediğiniz ek paket adlarını boşluk veya virgülle ayırarak yazın (örn: gnome-chess supertuxkart)."
+    },
+    {
+      "ad": "artiklari_temizle",
+      "etiket": "Oyun kısayollarını, kullanıcı kayıtlarını ve gereksiz bağımlılıkları temizle",
+      "tip": "onay",
+      "varsayilan": true,
+      "aciklama": "Kaldırılan oyunların /home/* altındaki masaüstü .desktop kısayollarını, yerel oyun verilerini ve artık bağımlılıkları (autoremove) temizler."
+    }
+  ]
+}
